@@ -1,16 +1,16 @@
 class Ocdeck < Formula
   desc "自托管的 opencode 任务编排 Web 控制台"
   homepage "https://github.com/Endlex-net/ex-ocdeck"
-  version "0.0.31"
+  version "0.0.32"
 
   on_arm do
-    url "https://github.com/Endlex-net/ex-ocdeck/releases/download/v0.0.31/ocdeck_darwin_arm64.tar.gz"
-    sha256 "543c9a71d60388c07b11e20c0b8b3c2772c2410e9d744712a60b5750a92a0247"
+    url "https://github.com/Endlex-net/ex-ocdeck/releases/download/v0.0.32/ocdeck_darwin_arm64.tar.gz"
+    sha256 "c65dfabd7a584b4f91cc23d01a2ae4ab8044e59f3084bc293bb1b6e5c4d01d21"
   end
 
   on_intel do
-    url "https://github.com/Endlex-net/ex-ocdeck/releases/download/v0.0.31/ocdeck_darwin_amd64.tar.gz"
-    sha256 "97d1fab57ac57d70bb07bc304adf5001d2e20ad219b4744dd8676c44a5324d44"
+    url "https://github.com/Endlex-net/ex-ocdeck/releases/download/v0.0.32/ocdeck_darwin_amd64.tar.gz"
+    sha256 "7e49b0dc7983a914bceb242d389129fdef01dea574dc89aa71c3385ed4979119"
   end
 
   depends_on "tmux"
